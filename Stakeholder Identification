@@ -1,0 +1,44 @@
+Set A – Online Learning Management System
+1. Stakeholder Identification
+
+Stakeholders: Stakeholders are the people who are involved in the system and interact with it.
+Sr. No.	Stakeholder	Role and Responsibility
+1	Student	Register, login, access courses and watch learning materials.
+2	Instructor	Create courses, upload study materials and conduct tests.
+3	Administrator	Manage users, courses and overall system activities.
+4	Course Manager	Organize courses and manage course content.
+5	Parents	Monitor students' learning progress and performance.
+6	System Developer	Develop, maintain and update the system.
+2. User Story Creation
+
+User Stories: User stories describe the requirements of a system from the user's point of view.
+
+    Student Registration:
+    As a student, I want to register on the system, so that I can access online courses.
+
+    Student Login:
+    As a student, I want to log in to my account, so that I can access my learning dashboard.
+
+    View Courses:
+    As a student, I want to view available courses, so that I can select a course of my interest.
+
+    Access Study Materials:
+    As a student, I want to download study materials, so that I can study anytime.
+
+    Create Courses:
+    As an instructor, I want to create new courses, so that students can learn new topics.
+
+    Upload Materials:
+    As an instructor, I want to upload videos and notes, so that students can access learning materials.
+
+    Conduct Tests:
+    As an instructor, I want to conduct online tests, so that I can evaluate students' knowledge.
+
+    Manage Users:
+    As an administrator, I want to manage student and instructor accounts, so that the system works properly.
+
+    View Progress:
+    As a student, I want to track my course progress, so that I can understand my learning performance.
+
+    Generate Reports:
+    As an administrator, I want to generate reports, so that I can monitor system activities.
