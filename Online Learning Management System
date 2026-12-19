@@ -1,0 +1,64 @@
+Set B – Online Learning Management System
+1. Acceptance Criteria
+
+Acceptance Criteria: Acceptance criteria are the conditions that a user story must satisfy to be considered complete.
+
+Using the Given–When–Then framework:
+1. Student Registration
+
+    Given: The student is on the registration page.
+    When: The student enters valid details and clicks Register.
+    Then: The system should create a new student account successfully.
+
+2. Student Login
+
+    Given: The student has a registered account.
+    When: The student enters a valid username and password.
+    Then: The system should allow the student to log in successfully.
+
+3. View Courses
+
+    Given: The student is logged into the system.
+    When: The student opens the course section.
+    Then: The system should display all available courses.
+
+4. Access Study Materials
+
+    Given: The student is enrolled in a course.
+    When: The student clicks on study materials.
+    Then: The system should display and allow downloading of study materials.
+
+5. Create Courses
+
+    Given: The instructor is logged into the system.
+    When: The instructor enters course details and clicks Create Course.
+    Then: The system should create and display the new course.
+
+6. Upload Materials
+
+    Given: The instructor has created a course.
+    When: The instructor uploads notes or videos.
+    Then: The system should save and display the uploaded materials.
+
+2. Definition of Ready (DoR)
+
+Definition of Ready (DoR): DoR is a checklist used to ensure that a user story is clear and complete before development begins.
+DoR Checklist
+
+    User story should be clearly written and understandable.
+    Requirements should be clearly defined.
+    Acceptance criteria should be mentioned.
+    User story should have business value.
+    Dependencies should be identified.Definition of Done (DoD) – Online Learning Management System
+
+Definition of Done (DoD): DoD is a checklist of conditions that must be completed before a user story is considered finished.
+DoD Checklist
+
+    All required coding and development work is completed.
+    All acceptance criteria are successfully satisfied.
+    Code is tested and working properly.
+    No major bugs or errors are present.
+    User interface is properly designed and working.
+    Database connection and operations are working correctly.
+    Code is reviewed and approved by the team.
+    All necessary documentation is completed.    
